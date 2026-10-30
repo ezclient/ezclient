@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "eu.ezclient.mixin",
+	"compatibilityLevel": "JAVA_8",
+	"client": [
+		${client_mixins}
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

@@ -1,0 +1,112 @@
+[
+	{
+		"id": "versions",
+		"date": "2026-10-24",
+		"tag": "update",
+		"image": "versions",
+		"title": {
+			"en": "17 versions: 1.8.9 to 26.3",
+			"de": "17 Versionen: 1.8.9 bis 26.3",
+			"fr": "17 versions : de 1.8.9 à 26.3",
+			"es": "17 versiones: de 1.8.9 a 26.3",
+			"tr": "17 sürüm: 1.8.9’dan 26.3’e",
+			"ru": "17 версий: от 1.8.9 до 26.3"
+		},
+		"text": {
+			"en": "HUD, menus, zoom, cosmetics and your own cape now work on every version in the list – from classic 1.8.9 PvP to the newest release.",
+			"de": "HUD, Menüs, Zoom, Cosmetics und dein eigenes Cape laufen jetzt auf jeder Version in der Liste – vom klassischen 1.8.9-PvP bis zur neuesten Version.",
+			"fr": "HUD, menus, zoom, cosmétiques et ta propre cape fonctionnent sur chaque version de la liste – du PvP 1.8.9 à la toute dernière version.",
+			"es": "HUD, menús, zoom, cosméticos y tu propia capa funcionan en cada versión de la lista, desde el PvP clásico 1.8.9 hasta la más reciente.",
+			"tr": "HUD, menüler, yakınlaştırma, kozmetikler ve kendi pelerinin artık listedeki her sürümde çalışıyor – klasik 1.8.9 PvP’den en yeni sürüme kadar.",
+			"ru": "HUD, меню, зум, косметика и свой плащ работают на каждой версии из списка – от классического PvP 1.8.9 до самой новой."
+		}
+	},
+	{
+		"id": "custom-capes",
+		"date": "2026-10-24",
+		"tag": "update",
+		"image": "capes",
+		"title": {
+			"en": "Your own cape + 19 HD capes",
+			"de": "Eigenes Cape + 19 HD-Capes",
+			"fr": "Ta propre cape + 19 capes HD",
+			"es": "Tu propia capa + 19 capas HD",
+			"tr": "Kendi pelerinin + 19 HD pelerin",
+			"ru": "Свой плащ + 19 HD-плащей"
+		},
+		"text": {
+			"en": "Upload any image as your cape – in the launcher or right in game. Plus Nebula, Dragon, Inferno, ezclient Neon and more in HD.",
+			"de": "Lade ein beliebiges Bild als Cape hoch – im Launcher oder direkt im Spiel. Dazu Nebula, Drache, Inferno, ezclient Neon und mehr in HD.",
+			"fr": "Importe n’importe quelle image comme cape – dans le launcher ou en jeu. Et Nébuleuse, Dragon, Inferno, ezclient Néon et plus en HD.",
+			"es": "Sube cualquier imagen como capa, en el launcher o en el juego. Además Nebulosa, Dragón, Infierno, ezclient Neón y más en HD.",
+			"tr": "Herhangi bir resmi pelerin olarak yükle – başlatıcıda ya da oyunda. Ayrıca Bulutsu, Ejderha, Cehennem, ezclient Neon ve dahası HD.",
+			"ru": "Загрузи любую картинку как плащ – в лаунчере или прямо в игре. А ещё Туманность, Дракон, Инферно, ezclient Неон и другие в HD."
+		}
+	},
+	{
+		"id": "cosmetics-update",
+		"date": "2026-10-23",
+		"tag": "update",
+		"image": "wings",
+		"title": {
+			"en": "77 new cosmetics",
+			"de": "77 neue Cosmetics",
+			"fr": "77 nouveaux cosmétiques",
+			"es": "77 cosméticos nuevos",
+			"tr": "77 yeni kozmetik",
+			"ru": "77 новых предметов косметики"
+		},
+		"text": {
+			"en": "Wings, hats, glasses, backpacks and pets – try them on in the launcher or press Right Shift in game.",
+			"de": "Flügel, Hüte, Brillen, Rucksäcke und Begleiter – probier sie im Launcher an oder drück im Spiel Rechte Shift.",
+			"fr": "Ailes, chapeaux, lunettes, sacs à dos et compagnons – essaie-les dans le launcher ou appuie sur Maj droite en jeu.",
+			"es": "Alas, sombreros, gafas, mochilas y mascotas: pruébalos en el launcher o pulsa Mayús derecha en el juego.",
+			"tr": "Kanatlar, şapkalar, gözlükler, çantalar ve evcil dostlar – başlatıcıda dene ya da oyunda Sağ Shift’e bas.",
+			"ru": "Крылья, шляпы, очки, рюкзаки и питомцы — примерьте их в лаунчере или нажмите правый Shift в игре."
+		}
+	},
+	{
+		"id": "hud-editor",
+		"date": "2026-10-22",
+		"tag": "feature",
+		"image": "hud",
+		"title": {
+			"en": "New HUD editor",
+			"de": "Neuer HUD-Editor",
+			"fr": "Nouvel éditeur de HUD",
+			"es": "Nuevo editor de HUD",
+			"tr": "Yeni HUD düzenleyici",
+			"ru": "Новый редактор HUD"
+		},
+		"text": {
+			"en": "20 mods with snapping, scaling and per-mod settings – just like you know it from the big clients.",
+			"de": "20 Mods mit Einrasten, Skalierung und Einstellungen pro Mod – wie man es von den großen Clients kennt.",
+			"fr": "20 mods avec aimantation, mise à l’échelle et réglages par mod – comme sur les grands clients.",
+			"es": "20 mods con ajuste magnético, escala y opciones por mod, como en los grandes clientes.",
+			"tr": "Mıknatıslı hizalama, ölçekleme ve mod başına ayarlarla 20 mod – büyük istemcilerdeki gibi.",
+			"ru": "20 модов с привязкой, масштабом и настройками — как в больших клиентах."
+		}
+	},
+	{
+		"id": "languages",
+		"date": "2026-10-21",
+		"tag": "launcher",
+		"image": "globe",
+		"title": {
+			"en": "6 languages",
+			"de": "6 Sprachen",
+			"fr": "6 langues",
+			"es": "6 idiomas",
+			"tr": "6 dil",
+			"ru": "6 языков"
+		},
+		"text": {
+			"en": "ezclient now speaks English, German, French, Spanish, Turkish and Russian.",
+			"de": "ezclient spricht jetzt Englisch, Deutsch, Französisch, Spanisch, Türkisch und Russisch.",
+			"fr": "ezclient parle désormais anglais, allemand, français, espagnol, turc et russe.",
+			"es": "ezclient ahora habla inglés, alemán, francés, español, turco y ruso.",
+			"tr": "ezclient artık İngilizce, Almanca, Fransızca, İspanyolca, Türkçe ve Rusça konuşuyor.",
+			"ru": "ezclient теперь говорит на английском, немецком, французском, испанском, турецком и русском."
+		}
+	}
+]

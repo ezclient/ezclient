@@ -1,0 +1,64 @@
+# Namen für 1.14.4 (ältere Namen bzw. eigener Nachbau von GuiGraphics und PoseStack)
+# Ein Wort = ganzer Name (Klasse/Methode), sonst wird der Text wörtlich ersetzt.
+GuiGraphicsExtractor -> GuiGraphics
+extractRenderState -> render
+extractBackground -> renderBackground
+extractPanorama -> renderPanorama
+extractProgressBar -> drawProgressBar
+g.text( -> g.drawString(
+g.item( -> g.renderItem(
+g.entity( -> g.submitEntityRenderState(
+# Fabric API
+keymapping.v1.KeyMappingHelper -> keybinding.v1.KeyBindingHelper
+KeyMappingHelper.registerKeyMapping( -> KeyBindingHelper.registerKeyBinding(
+LivingEntityRenderLayerRegistrationCallback -> LivingEntityFeatureRendererRegistrationCallback
+Identifier -> ResourceLocation
+# Pakete, die später verschoben wurden
+net.minecraft.client.gui.screens.options.OptionsScreen -> net.minecraft.client.gui.screens.OptionsScreen
+net.minecraft.client.gui.screens.options.LanguageSelectScreen -> net.minecraft.client.gui.screens.LanguageSelectScreen
+net.minecraft.world.entity.player.PlayerSkin -> net.minecraft.client.resources.PlayerSkin
+net.minecraft.client.renderer.rendertype.RenderTypes -> net.minecraft.client.renderer.RenderType
+RenderTypes -> RenderType
+net.minecraft.client.model.player.PlayerModel -> net.minecraft.client.model.PlayerModel
+MobEffects.SPEED -> MobEffects.MOVEMENT_SPEED
+# GuiGraphics gibt es erst ab 1.20 – stattdessen der Nachbau in eu.ezclient.compat
+net.minecraft.client.gui.GuiGraphics; -> eu.ezclient.compat.GuiGraphics;
+# Trank-Effekte waren noch keine Holder
+getEffect().value() -> getEffect()
+# Gegenstände, die es noch nicht gab
+Items.TRIAL_KEY -> Items.TRIPWIRE_HOOK
+Items.RECOVERY_COMPASS -> Items.COMPASS
+# Texte: vor 1.19 eigene Klassen für einfachen und übersetzten Text
+import net.minecraft.network.chat.Component; -> import net.minecraft.network.chat.*;
+Component.literal( -> new TextComponent(
+Component.translatable( -> new TranslatableComponent(
+Component.empty() -> TextComponent.EMPTY.copy()
+# Gson ist hier noch Version 2.8.0
+JsonParser.parseString( -> new JsonParser().parse(
+# Vor 1.17: Log4j statt SLF4J, Knöpfe über addButton, kein Fernrohr
+org.slf4j.LoggerFactory -> org.apache.logging.log4j.LogManager
+org.slf4j.Logger -> org.apache.logging.log4j.Logger
+LoggerFactory.getLogger( -> LogManager.getLogger(
+addRenderableWidget( -> addButton(
+Items.SPYGLASS -> Items.ENDER_EYE
+# Tasten-Konstanten direkt von GLFW, Blickrichtung noch als Feld
+com.mojang.blaze3d.platform.InputConstants -> org.lwjgl.glfw.GLFW
+InputConstants.KEY_ -> GLFW.GLFW_KEY_
+InputConstants.MOUSE_BUTTON_ -> GLFW.GLFW_MOUSE_BUTTON_
+.getYRot() -> .yRot
+.getXRot() -> .xRot
+GLFW.GLFW_KEY_RSHIFT -> GLFW.GLFW_KEY_RIGHT_SHIFT
+mc.player.getInventory() -> mc.player.inventory
+# Zielscheibe gibt es erst ab 1.16
+Items.TARGET -> Items.SPECTRAL_ARROW
+p.blockPosition() -> new BlockPos(p)
+# 1.14: kein PoseStack und kein RenderSystem – eigener Ersatz bzw. GlStateManager
+com.mojang.blaze3d.vertex.PoseStack -> eu.ezclient.compat.PoseStack
+RenderSystem.defaultBlendFunc() -> GlStateManager.blendFunc(770, 771)
+com.mojang.blaze3d.systems.RenderSystem -> com.mojang.blaze3d.platform.GlStateManager
+RenderSystem -> GlStateManager
+.getWindow() -> .window
+p.isShiftKeyDown() -> p.isSneaking()
+keyShift -> keySneak
+p.getX() -> p.x
+p.getZ() -> p.z

@@ -1,0 +1,19 @@
+{
+  "name": "ezclient-backend",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Cosmetics-Server für ezclient (Cloudflare Worker)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler d1 migrations apply ezclient --local && wrangler dev --var EZCLIENT_DEV:1",
+    "deploy": "wrangler d1 migrations apply ezclient --remote && wrangler deploy",
+    "capes": "node tools/capes.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "wrangler": "4.156.0"
+  }
+}

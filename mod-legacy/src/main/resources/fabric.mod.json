@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "ezclient",
+	"version": "${version}",
+	"name": "ezclient",
+	"description": "PvP-Client mit HUD, Zoom und Cosmetics.",
+	"authors": ["ezclient Team"],
+	"contact": {
+		"sources": "https://github.com/ezclient/ezclient"
+	},
+	"license": "MIT",
+	"icon": "assets/ezclient/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["eu.ezclient.EzClient"]
+	},
+	"mixins": ["ezclient.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "${minecraft_version}"
+	}
+}
